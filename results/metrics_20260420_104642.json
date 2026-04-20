@@ -1,0 +1,52 @@
+{
+  "claude-opus-4-6": {
+    "accuracy": 0.8214285714285714,
+    "total_tasks": 104,
+    "answered": 84,
+    "errors": 20,
+    "by_difficulty": {
+      "HARD": 0.7619047619047619,
+      "EXPERT": 0.5238095238095238,
+      "EASY": 1.0,
+      "MEDIUM": 1.0
+    },
+    "by_equivalence": {
+      "equivalent": 0.8484848484848485,
+      "inequivalent": 0.803921568627451
+    },
+    "latency_ms": {
+      "mean": 7081.446843487875,
+      "median": 5528.432369232178,
+      "max": 65481.884241104126
+    },
+    "confidence": {
+      "mean": 0.990833333333333,
+      "calibration": null
+    }
+  },
+  "claude-opus-4-5": {
+    "accuracy": 0.8375,
+    "total_tasks": 104,
+    "answered": 80,
+    "errors": 24,
+    "by_difficulty": {
+      "HARD": 0.8095238095238095,
+      "MEDIUM": 0.95,
+      "EASY": 1.0,
+      "EXPERT": 0.4666666666666667
+    },
+    "by_equivalence": {
+      "equivalent": 0.84375,
+      "inequivalent": 0.8333333333333334
+    },
+    "latency_ms": {
+      "mean": 6005.480307340622,
+      "median": 5478.650808334351,
+      "max": 11775.342464447021
+    },
+    "confidence": {
+      "mean": 0.9788732394366203,
+      "calibration": null
+    }
+  }
+}

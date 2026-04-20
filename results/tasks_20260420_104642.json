@@ -1,0 +1,1042 @@
+[
+  {
+    "id": 1,
+    "expr_a": "\u03bbz.\u03bbp.(z (z p))",
+    "expr_b": "\u03bbn.\u03bbb.(n (n (n b)))",
+    "equivalent": false,
+    "difficulty": "Difficulty.HARD",
+    "reduction_steps": 0,
+    "category": "church_inequivalent",
+    "description": "2 \u2260 3 in Church numerals"
+  },
+  {
+    "id": 2,
+    "expr_a": "((\u03bbn.\u03bbz.\u03bbz.((n z) (z z)) \u03bbg.\u03bbw.g) \u03bbg.\u03bbw.g)",
+    "expr_b": "\u03bbx.x",
+    "equivalent": true,
+    "difficulty": "Difficulty.EXPERT",
+    "reduction_steps": 8,
+    "category": "ski_combinators",
+    "description": "I = S K K combinator equivalence"
+  },
+  {
+    "id": 3,
+    "expr_a": "((\u03bbn.\u03bbp.\u03bbp.((n p) (p p)) \u03bbh.\u03bbf.h) \u03bbh.\u03bbf.h)",
+    "expr_b": "\u03bbg.g",
+    "equivalent": true,
+    "difficulty": "Difficulty.EXPERT",
+    "reduction_steps": 8,
+    "category": "ski_combinators",
+    "description": "I = S K K combinator equivalence"
+  },
+  {
+    "id": 4,
+    "expr_a": "(\u03bbw.\u03bbp.(w (w (w p))) \u03bbx.\u03bbb.(x (x b)))",
+    "expr_b": "\u03bbg.\u03bbw.(g (g (g (g (g (g (g (g w))))))))",
+    "equivalent": false,
+    "difficulty": "Difficulty.EXPERT",
+    "reduction_steps": 20,
+    "category": "church_exponentiation",
+    "description": "Church exponentiation pattern (trick question)"
+  },
+  {
+    "id": 5,
+    "expr_a": "(((\u03bbw.\u03bba.\u03bbb.((w b) a) (\u03bbw.\u03bba.\u03bbb.((w b) a) a)) h) b)",
+    "expr_b": "((a h) b)",
+    "equivalent": true,
+    "difficulty": "Difficulty.MEDIUM",
+    "reduction_steps": 6,
+    "category": "flip_involution",
+    "description": "Flip is an involution"
+  },
+  {
+    "id": 6,
+    "expr_a": "((\u03bbm.\u03bbz.\u03bba.(m (z a)) \u03bbn.\u03bbg.\u03bbm.(g ((n g) m))) \u03bbw.w)",
+    "expr_b": "\u03bbn.\u03bbg.\u03bbm.(g ((n g) m))",
+    "equivalent": true,
+    "difficulty": "Difficulty.MEDIUM",
+    "reduction_steps": 4,
+    "category": "composition",
+    "description": "Compose with identity cancels"
+  },
+  {
+    "id": 7,
+    "expr_a": "(((\u03bbn.\u03bbm.\u03bbz.((n z) m) (\u03bbn.\u03bbm.\u03bbz.((n z) m) h)) c) z)",
+    "expr_b": "((h c) z)",
+    "equivalent": true,
+    "difficulty": "Difficulty.MEDIUM",
+    "reduction_steps": 6,
+    "category": "flip_involution",
+    "description": "Flip is an involution"
+  },
+  {
+    "id": 8,
+    "expr_a": "((\u03bbb.b) y)",
+    "expr_b": "y",
+    "equivalent": true,
+    "difficulty": "Difficulty.EASY",
+    "reduction_steps": 1,
+    "category": "beta_reduction",
+    "description": "Simple identity application"
+  },
+  {
+    "id": 9,
+    "expr_a": "\u03bbg.\u03bby.((g y) f)",
+    "expr_b": "\u03bbg.((g f) y)",
+    "equivalent": false,
+    "difficulty": "Difficulty.MEDIUM",
+    "reduction_steps": 0,
+    "category": "inequivalent_curry",
+    "description": "Different currying order"
+  },
+  {
+    "id": 10,
+    "expr_a": "\u03bbb.\u03bby.((b y) m)",
+    "expr_b": "\u03bbb.((b m) y)",
+    "equivalent": false,
+    "difficulty": "Difficulty.MEDIUM",
+    "reduction_steps": 0,
+    "category": "inequivalent_curry",
+    "description": "Different currying order"
+  },
+  {
+    "id": 11,
+    "expr_a": "(\u03bbg.\u03bbn.(g (g (g n))) \u03bbm.\u03bbq.(m (m q)))",
+    "expr_b": "\u03bbz.\u03bbc.(z (z (z (z (z (z (z (z c))))))))",
+    "equivalent": false,
+    "difficulty": "Difficulty.EXPERT",
+    "reduction_steps": 20,
+    "category": "church_exponentiation",
+    "description": "Church exponentiation pattern (trick question)"
+  },
+  {
+    "id": 12,
+    "expr_a": "(((\u03bbg.\u03bbx.\u03bbz.((g z) x) (\u03bbg.\u03bbx.\u03bbz.((g z) x) p)) z) f)",
+    "expr_b": "((p z) f)",
+    "equivalent": true,
+    "difficulty": "Difficulty.MEDIUM",
+    "reduction_steps": 6,
+    "category": "flip_involution",
+    "description": "Flip is an involution"
+  },
+  {
+    "id": 13,
+    "expr_a": "((\u03bbh.\u03bbz.\u03bbz.(h (z z)) \u03bbg.\u03bbm.\u03bbz.(m ((g m) z))) \u03bbh.h)",
+    "expr_b": "\u03bbg.\u03bbm.\u03bbz.(m ((g m) z))",
+    "equivalent": true,
+    "difficulty": "Difficulty.MEDIUM",
+    "reduction_steps": 4,
+    "category": "composition",
+    "description": "Compose with identity cancels"
+  },
+  {
+    "id": 14,
+    "expr_a": "((w h) q)",
+    "expr_b": "((w q) h)",
+    "equivalent": false,
+    "difficulty": "Difficulty.MEDIUM",
+    "reduction_steps": 0,
+    "category": "inequivalent_order",
+    "description": "Different application order"
+  },
+  {
+    "id": 15,
+    "expr_a": "(\u03bbq.\u03bbq.(q (q (q q))) \u03bbb.\u03bbn.(b (b n)))",
+    "expr_b": "\u03bbf.\u03bbn.(f (f (f (f (f (f (f (f n))))))))",
+    "equivalent": false,
+    "difficulty": "Difficulty.EXPERT",
+    "reduction_steps": 20,
+    "category": "church_exponentiation",
+    "description": "Church exponentiation pattern (trick question)"
+  },
+  {
+    "id": 16,
+    "expr_a": "((\u03bbx.\u03bbb.\u03bbw.((x w) (b w)) \u03bbh.\u03bbp.h) \u03bbh.\u03bbp.h)",
+    "expr_b": "\u03bby.y",
+    "equivalent": true,
+    "difficulty": "Difficulty.EXPERT",
+    "reduction_steps": 8,
+    "category": "ski_combinators",
+    "description": "I = S K K combinator equivalence"
+  },
+  {
+    "id": 17,
+    "expr_a": "((\u03bbw.\u03bbh.\u03bbp.((w p) (h p)) \u03bbf.\u03bbq.f) \u03bbf.\u03bbq.f)",
+    "expr_b": "\u03bbg.g",
+    "equivalent": true,
+    "difficulty": "Difficulty.EXPERT",
+    "reduction_steps": 8,
+    "category": "ski_combinators",
+    "description": "I = S K K combinator equivalence"
+  },
+  {
+    "id": 18,
+    "expr_a": "((\u03bbz.\u03bbh.\u03bbq.(z (h q)) \u03bbx.\u03bba.\u03bbw.(a ((x a) w))) \u03bbq.q)",
+    "expr_b": "\u03bbx.\u03bba.\u03bbw.(a ((x a) w))",
+    "equivalent": true,
+    "difficulty": "Difficulty.MEDIUM",
+    "reduction_steps": 4,
+    "category": "composition",
+    "description": "Compose with identity cancels"
+  },
+  {
+    "id": 19,
+    "expr_a": "((\u03bbh.h) f)",
+    "expr_b": "f",
+    "equivalent": true,
+    "difficulty": "Difficulty.EASY",
+    "reduction_steps": 1,
+    "category": "beta_reduction",
+    "description": "Simple identity application"
+  },
+  {
+    "id": 20,
+    "expr_a": "(((\u03bbw.\u03bbh.w) m) h)",
+    "expr_b": "m",
+    "equivalent": true,
+    "difficulty": "Difficulty.EASY",
+    "reduction_steps": 2,
+    "category": "beta_chain",
+    "description": "K combinator application"
+  },
+  {
+    "id": 21,
+    "expr_a": "(\u03bbp.p (\u03bbp.p (\u03bbp.p (\u03bbp.p (\u03bbp.p z)))))",
+    "expr_b": "z",
+    "equivalent": true,
+    "difficulty": "Difficulty.HARD",
+    "reduction_steps": 5,
+    "category": "nested_identity",
+    "description": "Nested identity applications collapse"
+  },
+  {
+    "id": 22,
+    "expr_a": "(((\u03bbb.\u03bbp.\u03bba.((b a) p) (\u03bbb.\u03bbp.\u03bba.((b a) p) a)) z) w)",
+    "expr_b": "((a z) w)",
+    "equivalent": true,
+    "difficulty": "Difficulty.MEDIUM",
+    "reduction_steps": 6,
+    "category": "flip_involution",
+    "description": "Flip is an involution"
+  },
+  {
+    "id": 23,
+    "expr_a": "\u03bbx.\u03bbh.(x (x h))",
+    "expr_b": "\u03bbq.\u03bbh.(q (q (q h)))",
+    "equivalent": false,
+    "difficulty": "Difficulty.HARD",
+    "reduction_steps": 0,
+    "category": "church_inequivalent",
+    "description": "2 \u2260 3 in Church numerals"
+  },
+  {
+    "id": 24,
+    "expr_a": "((\u03bbw.\u03bbn.\u03bbw.\u03bba.((w w) ((n w) a)) \u03bbg.\u03bbq.(g (g q))) \u03bbm.\u03bbx.(m (m (m x))))",
+    "expr_b": "\u03bbp.\u03bbw.(p (p (p (p (p w)))))",
+    "equivalent": true,
+    "difficulty": "Difficulty.HARD",
+    "reduction_steps": 12,
+    "category": "church_arithmetic",
+    "description": "2 + 3 = 5 in Church numerals"
+  },
+  {
+    "id": 25,
+    "expr_a": "(\u03bbb.\u03bbz.(b (b (b z))) \u03bbw.\u03bbm.(w (w m)))",
+    "expr_b": "\u03bbp.\u03bbp.(p (p (p (p (p (p (p (p p))))))))",
+    "equivalent": false,
+    "difficulty": "Difficulty.EXPERT",
+    "reduction_steps": 20,
+    "category": "church_exponentiation",
+    "description": "Church exponentiation pattern (trick question)"
+  },
+  {
+    "id": 26,
+    "expr_a": "(\u03bbw.w (\u03bbw.w (\u03bbw.w (\u03bbw.w (\u03bbw.w z)))))",
+    "expr_b": "z",
+    "equivalent": true,
+    "difficulty": "Difficulty.HARD",
+    "reduction_steps": 5,
+    "category": "nested_identity",
+    "description": "Nested identity applications collapse"
+  },
+  {
+    "id": 27,
+    "expr_a": "((\u03bbg.g) a)",
+    "expr_b": "a",
+    "equivalent": true,
+    "difficulty": "Difficulty.EASY",
+    "reduction_steps": 1,
+    "category": "beta_reduction",
+    "description": "Simple identity application"
+  },
+  {
+    "id": 28,
+    "expr_a": "((a q) c)",
+    "expr_b": "((a c) q)",
+    "equivalent": false,
+    "difficulty": "Difficulty.MEDIUM",
+    "reduction_steps": 0,
+    "category": "inequivalent_order",
+    "description": "Different application order"
+  },
+  {
+    "id": 29,
+    "expr_a": "((\u03bbx.x) z)",
+    "expr_b": "z",
+    "equivalent": true,
+    "difficulty": "Difficulty.EASY",
+    "reduction_steps": 1,
+    "category": "beta_reduction",
+    "description": "Simple identity application"
+  },
+  {
+    "id": 30,
+    "expr_a": "(\u03bbm.\u03bbg.(m (m (m g))) \u03bby.\u03bby.(y (y y)))",
+    "expr_b": "\u03bbn.\u03bbb.(n (n (n (n (n (n (n (n b))))))))",
+    "equivalent": false,
+    "difficulty": "Difficulty.EXPERT",
+    "reduction_steps": 20,
+    "category": "church_exponentiation",
+    "description": "Church exponentiation pattern (trick question)"
+  },
+  {
+    "id": 31,
+    "expr_a": "(((\u03bbw.\u03bbc.\u03bbp.((w p) c) (\u03bbw.\u03bbc.\u03bbp.((w p) c) a)) y) x)",
+    "expr_b": "((a y) x)",
+    "equivalent": true,
+    "difficulty": "Difficulty.MEDIUM",
+    "reduction_steps": 6,
+    "category": "flip_involution",
+    "description": "Flip is an involution"
+  },
+  {
+    "id": 32,
+    "expr_a": "(\u03bbp.p)",
+    "expr_b": "(\u03bbp.\u03bbw.p)",
+    "equivalent": false,
+    "difficulty": "Difficulty.EASY",
+    "reduction_steps": 0,
+    "category": "inequivalent",
+    "description": "Identity vs constant function"
+  },
+  {
+    "id": 33,
+    "expr_a": "\u03bbq.\u03bbc.(q (q c))",
+    "expr_b": "\u03bbp.\u03bbx.(p (p (p x)))",
+    "equivalent": false,
+    "difficulty": "Difficulty.HARD",
+    "reduction_steps": 0,
+    "category": "church_inequivalent",
+    "description": "2 \u2260 3 in Church numerals"
+  },
+  {
+    "id": 34,
+    "expr_a": "(\u03bbx.x)",
+    "expr_b": "(\u03bbx.\u03bbw.x)",
+    "equivalent": false,
+    "difficulty": "Difficulty.EASY",
+    "reduction_steps": 0,
+    "category": "inequivalent",
+    "description": "Identity vs constant function"
+  },
+  {
+    "id": 35,
+    "expr_a": "(((\u03bbm.\u03bbz.m) p) z)",
+    "expr_b": "p",
+    "equivalent": true,
+    "difficulty": "Difficulty.EASY",
+    "reduction_steps": 2,
+    "category": "beta_chain",
+    "description": "K combinator application"
+  },
+  {
+    "id": 36,
+    "expr_a": "\u03bbw.\u03bbz.(w (w z))",
+    "expr_b": "\u03bbg.\u03bbq.(g (g (g q)))",
+    "equivalent": false,
+    "difficulty": "Difficulty.HARD",
+    "reduction_steps": 0,
+    "category": "church_inequivalent",
+    "description": "2 \u2260 3 in Church numerals"
+  },
+  {
+    "id": 37,
+    "expr_a": "((\u03bbn.\u03bbq.\u03bbf.\u03bbx.((n f) ((q f) x)) \u03bby.\u03bbz.(y (y z))) \u03bbf.\u03bbg.(f (f (f g))))",
+    "expr_b": "\u03bbx.\u03bbc.(x (x (x (x (x c)))))",
+    "equivalent": true,
+    "difficulty": "Difficulty.HARD",
+    "reduction_steps": 12,
+    "category": "church_arithmetic",
+    "description": "2 + 3 = 5 in Church numerals"
+  },
+  {
+    "id": 38,
+    "expr_a": "((\u03bbx.\u03bbc.\u03bbp.(x (c p)) \u03bba.\u03bbp.(a (a p))) \u03bbm.\u03bbq.(m (m (m q))))",
+    "expr_b": "\u03bbw.\u03bbc.(w (w (w (w (w (w c))))))",
+    "equivalent": true,
+    "difficulty": "Difficulty.HARD",
+    "reduction_steps": 15,
+    "category": "church_arithmetic",
+    "description": "2 \u00d7 3 = 6 in Church numerals"
+  },
+  {
+    "id": 39,
+    "expr_a": "((\u03bbg.\u03bbn.\u03bbx.\u03bbz.((g x) ((n x) z)) \u03bbw.\u03bbq.(w (w q))) \u03bbg.\u03bbx.(g (g (g x))))",
+    "expr_b": "\u03bbc.\u03bby.(c (c (c (c (c y)))))",
+    "equivalent": true,
+    "difficulty": "Difficulty.HARD",
+    "reduction_steps": 12,
+    "category": "church_arithmetic",
+    "description": "2 + 3 = 5 in Church numerals"
+  },
+  {
+    "id": 40,
+    "expr_a": "(\u03bbq.\u03bbz.(q (q (q z))) \u03bbh.\u03bbm.(h (h m)))",
+    "expr_b": "\u03bbz.\u03bbz.(z (z (z (z (z (z (z (z z))))))))",
+    "equivalent": false,
+    "difficulty": "Difficulty.EXPERT",
+    "reduction_steps": 20,
+    "category": "church_exponentiation",
+    "description": "Church exponentiation pattern (trick question)"
+  },
+  {
+    "id": 41,
+    "expr_a": "\u03bba.((\u03bba.a) a)",
+    "expr_b": "\u03bba.a",
+    "equivalent": true,
+    "difficulty": "Difficulty.EXPERT",
+    "reduction_steps": 2,
+    "category": "variable_shadowing",
+    "description": "Variable shadowing handling"
+  },
+  {
+    "id": 42,
+    "expr_a": "\u03bby.((\u03bby.y) y)",
+    "expr_b": "\u03bby.y",
+    "equivalent": true,
+    "difficulty": "Difficulty.EXPERT",
+    "reduction_steps": 2,
+    "category": "variable_shadowing",
+    "description": "Variable shadowing handling"
+  },
+  {
+    "id": 43,
+    "expr_a": "(\u03bby.y)",
+    "expr_b": "(\u03bby.\u03bby.y)",
+    "equivalent": false,
+    "difficulty": "Difficulty.EASY",
+    "reduction_steps": 0,
+    "category": "inequivalent",
+    "description": "Identity vs constant function"
+  },
+  {
+    "id": 44,
+    "expr_a": "(\u03bbx.x)",
+    "expr_b": "(\u03bbx.\u03bbw.x)",
+    "equivalent": false,
+    "difficulty": "Difficulty.EASY",
+    "reduction_steps": 0,
+    "category": "inequivalent",
+    "description": "Identity vs constant function"
+  },
+  {
+    "id": 45,
+    "expr_a": "((\u03bbg.g) a)",
+    "expr_b": "a",
+    "equivalent": true,
+    "difficulty": "Difficulty.EASY",
+    "reduction_steps": 1,
+    "category": "beta_reduction",
+    "description": "Simple identity application"
+  },
+  {
+    "id": 46,
+    "expr_a": "((g a) x)",
+    "expr_b": "((g x) a)",
+    "equivalent": false,
+    "difficulty": "Difficulty.MEDIUM",
+    "reduction_steps": 0,
+    "category": "inequivalent_order",
+    "description": "Different application order"
+  },
+  {
+    "id": 47,
+    "expr_a": "((\u03bbf.\u03bbh.\u03bbw.((f w) (h w)) \u03bbp.\u03bbz.p) \u03bbp.\u03bbz.p)",
+    "expr_b": "\u03bbf.f",
+    "equivalent": true,
+    "difficulty": "Difficulty.EXPERT",
+    "reduction_steps": 8,
+    "category": "ski_combinators",
+    "description": "I = S K K combinator equivalence"
+  },
+  {
+    "id": 48,
+    "expr_a": "\u03bby.\u03bbw.(y (y w))",
+    "expr_b": "\u03bbf.\u03bbn.(f (f (f n)))",
+    "equivalent": false,
+    "difficulty": "Difficulty.HARD",
+    "reduction_steps": 0,
+    "category": "church_inequivalent",
+    "description": "2 \u2260 3 in Church numerals"
+  },
+  {
+    "id": 49,
+    "expr_a": "\u03bbb.\u03bba.(b (b a))",
+    "expr_b": "\u03bbw.\u03bbn.(w (w (w n)))",
+    "equivalent": false,
+    "difficulty": "Difficulty.HARD",
+    "reduction_steps": 0,
+    "category": "church_inequivalent",
+    "description": "2 \u2260 3 in Church numerals"
+  },
+  {
+    "id": 50,
+    "expr_a": "(\u03bbn.\u03bbg.(n (n (n g))) \u03bbw.\u03bbn.(w (w n)))",
+    "expr_b": "\u03bbf.\u03bbc.(f (f (f (f (f (f (f (f c))))))))",
+    "equivalent": false,
+    "difficulty": "Difficulty.EXPERT",
+    "reduction_steps": 20,
+    "category": "church_exponentiation",
+    "description": "Church exponentiation pattern (trick question)"
+  },
+  {
+    "id": 51,
+    "expr_a": "((\u03bbq.\u03bbq.\u03bbq.\u03bby.((q q) ((q q) y)) \u03bbm.\u03bbg.(m (m g))) \u03bbn.\u03bbm.(n (n (n m))))",
+    "expr_b": "\u03bbm.\u03bbb.(m (m (m (m (m b)))))",
+    "equivalent": true,
+    "difficulty": "Difficulty.HARD",
+    "reduction_steps": 12,
+    "category": "church_arithmetic",
+    "description": "2 + 3 = 5 in Church numerals"
+  },
+  {
+    "id": 52,
+    "expr_a": "\u03bbb.\u03bbz.((b z) c)",
+    "expr_b": "\u03bbb.((b c) z)",
+    "equivalent": false,
+    "difficulty": "Difficulty.MEDIUM",
+    "reduction_steps": 0,
+    "category": "inequivalent_curry",
+    "description": "Different currying order"
+  },
+  {
+    "id": 53,
+    "expr_a": "\u03bbn.\u03bbz.(n (n z))",
+    "expr_b": "\u03bba.\u03bbm.(a (a (a m)))",
+    "equivalent": false,
+    "difficulty": "Difficulty.HARD",
+    "reduction_steps": 0,
+    "category": "church_inequivalent",
+    "description": "2 \u2260 3 in Church numerals"
+  },
+  {
+    "id": 54,
+    "expr_a": "(((\u03bbf.\u03bbn.\u03bby.((f y) n) (\u03bbf.\u03bbn.\u03bby.((f y) n) p)) m) f)",
+    "expr_b": "((p m) f)",
+    "equivalent": true,
+    "difficulty": "Difficulty.MEDIUM",
+    "reduction_steps": 6,
+    "category": "flip_involution",
+    "description": "Flip is an involution"
+  },
+  {
+    "id": 55,
+    "expr_a": "(((\u03bbm.\u03bbf.m) f) f)",
+    "expr_b": "f",
+    "equivalent": true,
+    "difficulty": "Difficulty.EASY",
+    "reduction_steps": 2,
+    "category": "beta_chain",
+    "description": "K combinator application"
+  },
+  {
+    "id": 56,
+    "expr_a": "((\u03bbb.\u03bbc.\u03bba.((b a) (c a)) \u03bbz.\u03bbb.z) \u03bbz.\u03bbb.z)",
+    "expr_b": "\u03bbx.x",
+    "equivalent": true,
+    "difficulty": "Difficulty.EXPERT",
+    "reduction_steps": 8,
+    "category": "ski_combinators",
+    "description": "I = S K K combinator equivalence"
+  },
+  {
+    "id": 57,
+    "expr_a": "((\u03bbx.x) p)",
+    "expr_b": "p",
+    "equivalent": true,
+    "difficulty": "Difficulty.EASY",
+    "reduction_steps": 1,
+    "category": "beta_reduction",
+    "description": "Simple identity application"
+  },
+  {
+    "id": 58,
+    "expr_a": "(\u03bbq.q)",
+    "expr_b": "(\u03bbq.\u03bbq.q)",
+    "equivalent": false,
+    "difficulty": "Difficulty.EASY",
+    "reduction_steps": 0,
+    "category": "inequivalent",
+    "description": "Identity vs constant function"
+  },
+  {
+    "id": 59,
+    "expr_a": "(\u03bbq.q)",
+    "expr_b": "(\u03bbq.\u03bbm.q)",
+    "equivalent": false,
+    "difficulty": "Difficulty.EASY",
+    "reduction_steps": 0,
+    "category": "inequivalent",
+    "description": "Identity vs constant function"
+  },
+  {
+    "id": 60,
+    "expr_a": "\u03bbg.\u03bba.(g (g a))",
+    "expr_b": "\u03bbq.\u03bbz.(q (q (q z)))",
+    "equivalent": false,
+    "difficulty": "Difficulty.HARD",
+    "reduction_steps": 0,
+    "category": "church_inequivalent",
+    "description": "2 \u2260 3 in Church numerals"
+  },
+  {
+    "id": 61,
+    "expr_a": "(\u03bbn.n)",
+    "expr_b": "(\u03bbn.\u03bbh.n)",
+    "equivalent": false,
+    "difficulty": "Difficulty.EASY",
+    "reduction_steps": 0,
+    "category": "inequivalent",
+    "description": "Identity vs constant function"
+  },
+  {
+    "id": 62,
+    "expr_a": "\u03bbx.\u03bbb.((x b) g)",
+    "expr_b": "\u03bbx.((x g) b)",
+    "equivalent": false,
+    "difficulty": "Difficulty.MEDIUM",
+    "reduction_steps": 0,
+    "category": "inequivalent_curry",
+    "description": "Different currying order"
+  },
+  {
+    "id": 63,
+    "expr_a": "((\u03bbm.\u03bbz.\u03bbp.(m (z p)) \u03bba.\u03bbz.(a (a z))) \u03bbq.\u03bba.(q (q (q a))))",
+    "expr_b": "\u03bby.\u03bbm.(y (y (y (y (y (y m))))))",
+    "equivalent": true,
+    "difficulty": "Difficulty.HARD",
+    "reduction_steps": 15,
+    "category": "church_arithmetic",
+    "description": "2 \u00d7 3 = 6 in Church numerals"
+  },
+  {
+    "id": 64,
+    "expr_a": "(\u03bby.y)",
+    "expr_b": "(\u03bby.\u03bbf.y)",
+    "equivalent": false,
+    "difficulty": "Difficulty.EASY",
+    "reduction_steps": 0,
+    "category": "inequivalent",
+    "description": "Identity vs constant function"
+  },
+  {
+    "id": 65,
+    "expr_a": "(\u03bbg.g (\u03bbg.g (\u03bbg.g (\u03bbg.g (\u03bbg.g z)))))",
+    "expr_b": "z",
+    "equivalent": true,
+    "difficulty": "Difficulty.HARD",
+    "reduction_steps": 5,
+    "category": "nested_identity",
+    "description": "Nested identity applications collapse"
+  },
+  {
+    "id": 66,
+    "expr_a": "(\u03bba.\u03bbz.(a (a (a z))) \u03bbg.\u03bbx.(g (g x)))",
+    "expr_b": "\u03bbx.\u03bba.(x (x (x (x (x (x (x (x a))))))))",
+    "equivalent": false,
+    "difficulty": "Difficulty.EXPERT",
+    "reduction_steps": 20,
+    "category": "church_exponentiation",
+    "description": "Church exponentiation pattern (trick question)"
+  },
+  {
+    "id": 67,
+    "expr_a": "\u03bbc.\u03bbb.(c (c b))",
+    "expr_b": "\u03bbz.\u03bbg.(z (z (z g)))",
+    "equivalent": false,
+    "difficulty": "Difficulty.HARD",
+    "reduction_steps": 0,
+    "category": "church_inequivalent",
+    "description": "2 \u2260 3 in Church numerals"
+  },
+  {
+    "id": 68,
+    "expr_a": "((\u03bbf.\u03bbb.\u03bbc.\u03bbz.((f c) ((b c) z)) \u03bbz.\u03bbx.(z (z x))) \u03bbg.\u03bbq.(g (g (g q))))",
+    "expr_b": "\u03bbm.\u03bbp.(m (m (m (m (m p)))))",
+    "equivalent": true,
+    "difficulty": "Difficulty.HARD",
+    "reduction_steps": 12,
+    "category": "church_arithmetic",
+    "description": "2 + 3 = 5 in Church numerals"
+  },
+  {
+    "id": 69,
+    "expr_a": "(\u03bbx.x)",
+    "expr_b": "(\u03bbx.\u03bbz.x)",
+    "equivalent": false,
+    "difficulty": "Difficulty.EASY",
+    "reduction_steps": 0,
+    "category": "inequivalent",
+    "description": "Identity vs constant function"
+  },
+  {
+    "id": 70,
+    "expr_a": "\u03bbp.\u03bbw.((p w) w)",
+    "expr_b": "\u03bbp.((p w) w)",
+    "equivalent": false,
+    "difficulty": "Difficulty.MEDIUM",
+    "reduction_steps": 0,
+    "category": "inequivalent_curry",
+    "description": "Different currying order"
+  },
+  {
+    "id": 71,
+    "expr_a": "\u03bby.\u03bbc.(y (y c))",
+    "expr_b": "\u03bbn.\u03bbq.(n (n (n q)))",
+    "equivalent": false,
+    "difficulty": "Difficulty.HARD",
+    "reduction_steps": 0,
+    "category": "church_inequivalent",
+    "description": "2 \u2260 3 in Church numerals"
+  },
+  {
+    "id": 72,
+    "expr_a": "((\u03bbf.\u03bbg.\u03bbp.(f (g p)) \u03bbz.\u03bbb.\u03bbp.(b ((z b) p))) \u03bby.y)",
+    "expr_b": "\u03bbz.\u03bbb.\u03bbp.(b ((z b) p))",
+    "equivalent": true,
+    "difficulty": "Difficulty.MEDIUM",
+    "reduction_steps": 4,
+    "category": "composition",
+    "description": "Compose with identity cancels"
+  },
+  {
+    "id": 73,
+    "expr_a": "\u03bby.\u03bbh.((y h) h)",
+    "expr_b": "\u03bby.((y h) h)",
+    "equivalent": false,
+    "difficulty": "Difficulty.MEDIUM",
+    "reduction_steps": 0,
+    "category": "inequivalent_curry",
+    "description": "Different currying order"
+  },
+  {
+    "id": 74,
+    "expr_a": "(\u03bbf.\u03bbm.(f (f (f m))) \u03bba.\u03bbx.(a (a x)))",
+    "expr_b": "\u03bbx.\u03bby.(x (x (x (x (x (x (x (x y))))))))",
+    "equivalent": false,
+    "difficulty": "Difficulty.EXPERT",
+    "reduction_steps": 20,
+    "category": "church_exponentiation",
+    "description": "Church exponentiation pattern (trick question)"
+  },
+  {
+    "id": 75,
+    "expr_a": "(((\u03bbg.\u03bbb.\u03bbp.((g p) b) (\u03bbg.\u03bbb.\u03bbp.((g p) b) f)) h) b)",
+    "expr_b": "((f h) b)",
+    "equivalent": true,
+    "difficulty": "Difficulty.MEDIUM",
+    "reduction_steps": 6,
+    "category": "flip_involution",
+    "description": "Flip is an involution"
+  },
+  {
+    "id": 76,
+    "expr_a": "(\u03bbq.q (\u03bbq.q (\u03bbq.q (\u03bbq.q (\u03bbq.q z)))))",
+    "expr_b": "z",
+    "equivalent": true,
+    "difficulty": "Difficulty.HARD",
+    "reduction_steps": 5,
+    "category": "nested_identity",
+    "description": "Nested identity applications collapse"
+  },
+  {
+    "id": 77,
+    "expr_a": "((\u03bbq.q) c)",
+    "expr_b": "c",
+    "equivalent": true,
+    "difficulty": "Difficulty.EASY",
+    "reduction_steps": 1,
+    "category": "beta_reduction",
+    "description": "Simple identity application"
+  },
+  {
+    "id": 78,
+    "expr_a": "\u03bbn.((\u03bbn.n) n)",
+    "expr_b": "\u03bbn.n",
+    "equivalent": true,
+    "difficulty": "Difficulty.EXPERT",
+    "reduction_steps": 2,
+    "category": "variable_shadowing",
+    "description": "Variable shadowing handling"
+  },
+  {
+    "id": 79,
+    "expr_a": "\u03bbw.\u03bbp.(w (w p))",
+    "expr_b": "\u03bbm.\u03bbp.(m (m (m p)))",
+    "equivalent": false,
+    "difficulty": "Difficulty.HARD",
+    "reduction_steps": 0,
+    "category": "church_inequivalent",
+    "description": "2 \u2260 3 in Church numerals"
+  },
+  {
+    "id": 80,
+    "expr_a": "(\u03bbx.x)",
+    "expr_b": "(\u03bbx.\u03bbz.x)",
+    "equivalent": false,
+    "difficulty": "Difficulty.EASY",
+    "reduction_steps": 0,
+    "category": "inequivalent",
+    "description": "Identity vs constant function"
+  },
+  {
+    "id": 81,
+    "expr_a": "w",
+    "expr_b": "\u03bbg.(w g)",
+    "equivalent": true,
+    "difficulty": "Difficulty.EASY",
+    "reduction_steps": 0,
+    "category": "eta_conversion",
+    "description": "\u03b7-equivalence"
+  },
+  {
+    "id": 82,
+    "expr_a": "\u03bbm.\u03bbg.(m (m g))",
+    "expr_b": "\u03bbc.\u03bbn.(c (c (c n)))",
+    "equivalent": false,
+    "difficulty": "Difficulty.HARD",
+    "reduction_steps": 0,
+    "category": "church_inequivalent",
+    "description": "2 \u2260 3 in Church numerals"
+  },
+  {
+    "id": 83,
+    "expr_a": "((\u03bbz.\u03bbp.\u03bbn.((z n) (p n)) \u03bbz.\u03bbn.z) \u03bbz.\u03bbn.z)",
+    "expr_b": "\u03bbh.h",
+    "equivalent": true,
+    "difficulty": "Difficulty.EXPERT",
+    "reduction_steps": 8,
+    "category": "ski_combinators",
+    "description": "I = S K K combinator equivalence"
+  },
+  {
+    "id": 84,
+    "expr_a": "((\u03bbc.\u03bbb.\u03bba.(c (b a)) \u03bbc.\u03bbf.\u03bbx.(f ((c f) x))) \u03bbn.n)",
+    "expr_b": "\u03bbc.\u03bbf.\u03bbx.(f ((c f) x))",
+    "equivalent": true,
+    "difficulty": "Difficulty.MEDIUM",
+    "reduction_steps": 4,
+    "category": "composition",
+    "description": "Compose with identity cancels"
+  },
+  {
+    "id": 85,
+    "expr_a": "\u03bba.((\u03bba.a) a)",
+    "expr_b": "\u03bba.a",
+    "equivalent": true,
+    "difficulty": "Difficulty.EXPERT",
+    "reduction_steps": 2,
+    "category": "variable_shadowing",
+    "description": "Variable shadowing handling"
+  },
+  {
+    "id": 86,
+    "expr_a": "((\u03bbm.\u03bby.\u03bbx.\u03bbw.((m x) ((y x) w)) \u03bbf.\u03bby.(f (f y))) \u03bbz.\u03bbn.(z (z (z n))))",
+    "expr_b": "\u03bbw.\u03bbh.(w (w (w (w (w h)))))",
+    "equivalent": true,
+    "difficulty": "Difficulty.HARD",
+    "reduction_steps": 12,
+    "category": "church_arithmetic",
+    "description": "2 + 3 = 5 in Church numerals"
+  },
+  {
+    "id": 87,
+    "expr_a": "\u03bba.\u03bbm.(a (a m))",
+    "expr_b": "\u03bby.\u03bbg.(y (y (y g)))",
+    "equivalent": false,
+    "difficulty": "Difficulty.HARD",
+    "reduction_steps": 0,
+    "category": "church_inequivalent",
+    "description": "2 \u2260 3 in Church numerals"
+  },
+  {
+    "id": 88,
+    "expr_a": "\u03bbn.\u03bbq.((n q) c)",
+    "expr_b": "\u03bbn.((n c) q)",
+    "equivalent": false,
+    "difficulty": "Difficulty.MEDIUM",
+    "reduction_steps": 0,
+    "category": "inequivalent_curry",
+    "description": "Different currying order"
+  },
+  {
+    "id": 89,
+    "expr_a": "(((\u03bbb.\u03bbg.\u03bbc.((b c) g) (\u03bbb.\u03bbg.\u03bbc.((b c) g) m)) p) f)",
+    "expr_b": "((m p) f)",
+    "equivalent": true,
+    "difficulty": "Difficulty.MEDIUM",
+    "reduction_steps": 6,
+    "category": "flip_involution",
+    "description": "Flip is an involution"
+  },
+  {
+    "id": 90,
+    "expr_a": "\u03bbg.((\u03bbg.g) g)",
+    "expr_b": "\u03bbg.g",
+    "equivalent": true,
+    "difficulty": "Difficulty.EXPERT",
+    "reduction_steps": 2,
+    "category": "variable_shadowing",
+    "description": "Variable shadowing handling"
+  },
+  {
+    "id": 91,
+    "expr_a": "(\u03bbz.z)",
+    "expr_b": "(\u03bbz.\u03bbn.z)",
+    "equivalent": false,
+    "difficulty": "Difficulty.EASY",
+    "reduction_steps": 0,
+    "category": "inequivalent",
+    "description": "Identity vs constant function"
+  },
+  {
+    "id": 92,
+    "expr_a": "(\u03bbh.h)",
+    "expr_b": "(\u03bbh.\u03bbp.h)",
+    "equivalent": false,
+    "difficulty": "Difficulty.EASY",
+    "reduction_steps": 0,
+    "category": "inequivalent",
+    "description": "Identity vs constant function"
+  },
+  {
+    "id": 93,
+    "expr_a": "(\u03bbx.x (\u03bbx.x (\u03bbx.x (\u03bbx.x (\u03bbx.x z)))))",
+    "expr_b": "z",
+    "equivalent": true,
+    "difficulty": "Difficulty.HARD",
+    "reduction_steps": 5,
+    "category": "nested_identity",
+    "description": "Nested identity applications collapse"
+  },
+  {
+    "id": 94,
+    "expr_a": "((\u03bbg.\u03bbb.\u03bbp.(g (b p)) \u03bbm.\u03bbz.\u03bbh.(z ((m z) h))) \u03bbw.w)",
+    "expr_b": "\u03bbm.\u03bbz.\u03bbh.(z ((m z) h))",
+    "equivalent": true,
+    "difficulty": "Difficulty.MEDIUM",
+    "reduction_steps": 4,
+    "category": "composition",
+    "description": "Compose with identity cancels"
+  },
+  {
+    "id": 95,
+    "expr_a": "(\u03bba.\u03bbp.(a (a (a p))) \u03bbc.\u03bba.(c (c a)))",
+    "expr_b": "\u03bbp.\u03bbg.(p (p (p (p (p (p (p (p g))))))))",
+    "equivalent": false,
+    "difficulty": "Difficulty.EXPERT",
+    "reduction_steps": 20,
+    "category": "church_exponentiation",
+    "description": "Church exponentiation pattern (trick question)"
+  },
+  {
+    "id": 96,
+    "expr_a": "\u03bbq.\u03bbp.(q (q p))",
+    "expr_b": "\u03bbg.\u03bbb.(g (g (g b)))",
+    "equivalent": false,
+    "difficulty": "Difficulty.HARD",
+    "reduction_steps": 0,
+    "category": "church_inequivalent",
+    "description": "2 \u2260 3 in Church numerals"
+  },
+  {
+    "id": 97,
+    "expr_a": "((\u03bbp.\u03bbg.\u03bbc.\u03bbw.((p c) ((g c) w)) \u03bbc.\u03bbw.(c (c w))) \u03bbf.\u03bba.(f (f (f a))))",
+    "expr_b": "\u03bbb.\u03bba.(b (b (b (b (b a)))))",
+    "equivalent": true,
+    "difficulty": "Difficulty.HARD",
+    "reduction_steps": 12,
+    "category": "church_arithmetic",
+    "description": "2 + 3 = 5 in Church numerals"
+  },
+  {
+    "id": 98,
+    "expr_a": "(\u03bbh.\u03bbp.(h (h (h p))) \u03bbg.\u03bbg.(g (g g)))",
+    "expr_b": "\u03bbz.\u03bbp.(z (z (z (z (z (z (z (z p))))))))",
+    "equivalent": false,
+    "difficulty": "Difficulty.EXPERT",
+    "reduction_steps": 20,
+    "category": "church_exponentiation",
+    "description": "Church exponentiation pattern (trick question)"
+  },
+  {
+    "id": 99,
+    "expr_a": "(((\u03bbh.\u03bba.h) z) a)",
+    "expr_b": "z",
+    "equivalent": true,
+    "difficulty": "Difficulty.EASY",
+    "reduction_steps": 2,
+    "category": "beta_chain",
+    "description": "K combinator application"
+  },
+  {
+    "id": 100,
+    "expr_a": "\u03bbn.\u03bbg.((n g) z)",
+    "expr_b": "\u03bbn.((n z) g)",
+    "equivalent": false,
+    "difficulty": "Difficulty.MEDIUM",
+    "reduction_steps": 0,
+    "category": "inequivalent_curry",
+    "description": "Different currying order"
+  },
+  {
+    "id": 101,
+    "expr_a": "((n y) p)",
+    "expr_b": "((n p) y)",
+    "equivalent": false,
+    "difficulty": "Difficulty.MEDIUM",
+    "reduction_steps": 0,
+    "category": "inequivalent_order",
+    "description": "Different application order"
+  },
+  {
+    "id": 102,
+    "expr_a": "((c g) c)",
+    "expr_b": "((c c) g)",
+    "equivalent": false,
+    "difficulty": "Difficulty.MEDIUM",
+    "reduction_steps": 0,
+    "category": "inequivalent_order",
+    "description": "Different application order"
+  },
+  {
+    "id": 103,
+    "expr_a": "\u03bby.\u03bbm.((y m) p)",
+    "expr_b": "\u03bby.((y p) m)",
+    "equivalent": false,
+    "difficulty": "Difficulty.MEDIUM",
+    "reduction_steps": 0,
+    "category": "inequivalent_curry",
+    "description": "Different currying order"
+  },
+  {
+    "id": 104,
+    "expr_a": "(\u03bbz.\u03bba.(z (z (z a))) \u03bbw.\u03bbn.(w (w n)))",
+    "expr_b": "\u03bbx.\u03bbb.(x (x (x (x (x (x (x (x b))))))))",
+    "equivalent": false,
+    "difficulty": "Difficulty.EXPERT",
+    "reduction_steps": 20,
+    "category": "church_exponentiation",
+    "description": "Church exponentiation pattern (trick question)"
+  }
+]

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: "IREquiv: Interaction Net Equivalence Benchmark for LLMs"
+message: "If you use this benchmark, please cite it as below."
+type: software
+authors:
+  - name: "IREquiv Benchmark Contributors"
+date-released: 2025-04-20
+url: "https://github.com/yourusername/irequiv-benchmark"
+abstract: "A benchmark testing the ability of Large Language Models to determine equivalence of lambda calculus expressions represented as interaction nets. Tests symbolic reduction and equivalence detection — core capabilities needed for compiler construction, program verification, and formal methods."
+keywords:
+  - "lambda calculus"
+  - "interaction nets"
+  - "benchmark"
+  - "large language models"
+  - "symbolic reasoning"
+  - "formal methods"
+license: MIT
